@@ -1,15 +1,25 @@
 {# frootbox
 title: Form
-description: A form from the backend, e.g. for contact or registration. Entries arrive by mail and stay in the backend.
+description: A form from the backend, e.g. for contact or registration. Entries arrive by mail and stay in the backend. With the layout "Text beside the form" a text stands in a second column, on the right in left-to-right languages, e.g. the address or opening hours; on narrow room it follows the form.
 group: form
 keywords: [Form, Contact, Inquiry, Registration, Mail]
 options:
   form: { type: choice, label: Form, source: frootbox/forms/form.choices }
+  layout:
+    type: choice
+    label: Layout
+    choices: { single: "Form only", text: "Text beside the form" }
+    default: single
+fields:
+  text: { type: richtext, label: Text, optional: true, description: "Beside the form, e.g. the address, opening hours or a contact person" }
 query: [fbForm, fbFormError]
 #}
 {% if form %}
 {% set f = form %}
-<section class="forms" id="form-{{ f.id }}"{% if f.language != content_language() %} lang="{{ f.language }}" dir="{{ f.direction }}"{% endif %}>
+{% set beside = options.layout == 'text' %}
+<section class="forms{{ beside ? ' forms--beside' }}" id="form-{{ f.id }}"{% if f.language != content_language() %} lang="{{ f.language }}" dir="{{ f.direction }}"{% endif %}>
+  {#- Beside the form a text of the block; it is in the language of the page, the form may fall back to another. -#}
+  {% if beside %}<div class="forms__main">{% endif %}
   {% if f.title %}{{ heading_text(f.title, 0, {class: 'forms__title'}) }}{% endif %}
   <div class="forms__success" role="status" tabindex="-1" data-forms-success{% if not sent %} hidden{% endif %}>
     {%- if sent %}<p>{{ f.success ?: t('Thank you, your message has been sent.') }}</p>{% endif -%}
@@ -103,6 +113,8 @@ query: [fbForm, fbFormError]
     </div>
   </form>
   {% endif %}
+  {% if beside %}</div>
+  <div class="forms__text"{% if f.language != content_language() %} lang="{{ content_language() }}"{% endif %}>{{ field('text') }}</div>{% endif %}
 </section>
 {% elseif editing() %}
 <p class="forms__empty">{{ t('Choose a published form in the options of this block.') }}</p>

@@ -37,6 +37,11 @@ Füg einer Seite den Block **Formular** hinzu und wähl in seinen
 Optionen das Formular. Dasselbe Formular kann auf mehreren Seiten
 stehen; seine Einsendungen kommen an einer Stelle an.
 
+Mit dem Layout **Text neben dem Formular** steht ein eigener Text in
+einer zweiten Spalte neben dem Formular, z. B. Adresse oder
+Öffnungszeiten. Du schreibst ihn direkt auf der Seite. Ist zu wenig
+Platz, folgt der Text unter dem Formular.
+
 ## Einsendungen
 
 Jede Einsendung bleibt beim Formular und geht per Mail an die
