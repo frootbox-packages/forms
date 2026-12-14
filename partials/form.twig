@@ -18,7 +18,6 @@
   <div class="forms__trap" aria-hidden="true">
     <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
   </div>
-  {% if f.required %}<p class="forms__note">{{ t('Fields marked with * are required.') }}</p>{% endif %}
   {% for field in f.fields %}
     {% set id = 'form-' ~ f.id ~ '-' ~ field.key %}
     {% set described = [field.hint ? id ~ '-hint', id ~ '-error']|filter(v => v)|join(' ') %}
@@ -92,5 +91,7 @@
   <div class="forms__actions">
     <button type="submit" class="forms__button">{{ f.button ?: t('Send') }}</button>
   </div>
+  {#- Below the button; the fields themselves say they are required to screen readers. -#}
+  {% if f.required %}<p class="forms__note">{{ t('Fields marked with * are required.') }}</p>{% endif %}
 </form>
 {% endif %}
