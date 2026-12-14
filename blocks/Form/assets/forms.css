@@ -35,7 +35,7 @@ textarea.forms__input { resize: vertical; }
 .forms__trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .forms__empty { margin: 0; color: var(--color-muted, #57534e); }
 .forms__input--short { max-inline-size: 8rem; }
-/* With text beside it: the form at the start, the text in a second column at the end; when the room is too narrow for both, the text follows the form. */
+/* Text beside the form (view End): the form at the start, the text in a second column at the end; when the room is too narrow for both, the text follows the form. */
 .forms--beside { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: var(--space-l, 2rem) var(--space-xl, 3rem); }
 .forms__main { display: flex; flex: 3 1 22rem; flex-direction: column; gap: var(--space-m, 1.5rem); min-inline-size: 0; }
 .forms__text { flex: 2 1 14rem; min-inline-size: 0; }

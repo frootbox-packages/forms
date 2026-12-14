@@ -37,7 +37,7 @@ Add the block **Form** to a page and choose the form in its options.
 The same form can stand on several pages; its entries all arrive in one
 place.
 
-With the layout **Text beside the form** a text of your own stands in a
+With the variant **Text beside the form** a text of your own stands in a
 second column next to the form, e.g. the address or opening hours. Type
 it right on the page. When there is too little room, the text follows
 below the form.

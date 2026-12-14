@@ -1,0 +1,18 @@
+{# frootbox
+title: Text beside the form
+description: The form with a text beside it, e.g. the address or opening hours. On narrow room the text follows the form.
+options:
+  form: { type: choice, label: Form, source: frootbox/forms/form.choices }
+#}
+{% if form %}
+{% set f = form %}
+<section class="forms forms--beside" id="form-{{ f.id }}"{% if f.language != content_language() %} lang="{{ f.language }}" dir="{{ f.direction }}"{% endif %}>
+  <div class="forms__main">
+    {% include '@frootbox/forms/form.twig' %}
+  </div>
+  {#- The text belongs to the block in the language of the page; the form may fall back to another. -#}
+  <div class="forms__text"{% if f.language != content_language() %} lang="{{ content_language() }}"{% endif %}>{{ field('text') }}</div>
+</section>
+{% elseif editing() %}
+<p class="forms__empty">{{ t('Choose a published form in the options of this block.') }}</p>
+{% endif %}

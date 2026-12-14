@@ -1,0 +1,7 @@
+title: Form
+description: A form from the backend, e.g. for contact or registration. Entries arrive by mail and stay in the backend. Choose the form in the options; the variant "Text beside the form" adds a text in a second column, e.g. the address or opening hours.
+group: form
+keywords: [Form, Contact, Inquiry, Registration, Mail]
+fields:
+  text: { type: richtext, label: Text, optional: true, description: "Beside the form, e.g. the address, opening hours or a contact person" }
+query: [fbForm, fbFormError]

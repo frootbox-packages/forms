@@ -2,8 +2,10 @@
 "Forms": "Formulare"
 "Forms built from field types, entries by mail and in the backend, spam protection with captchas of your choice and a spam folder": "Formulare aus Feldtypen, Einsendungen per Mail und im Backend, Spam-Schutz mit wählbarem Captcha und Spam-Ordner"
 "Form": "Formular"
-"A form from the backend, e.g. for contact or registration. Entries arrive by mail and stay in the backend. With the layout \"Text beside the form\" a text stands in a second column, on the right in left-to-right languages, e.g. the address or opening hours; on narrow room it follows the form.": "Ein Formular aus dem Backend, z. B. für Kontakt oder Anmeldung. Einsendungen kommen per Mail und bleiben im Backend. Mit dem Layout „Text neben dem Formular“ steht ein Text in einer zweiten Spalte, in Sprachen von links nach rechts rechts, z. B. Adresse oder Öffnungszeiten; bei wenig Platz folgt er unter dem Formular."
+"A form from the backend, e.g. for contact or registration. Entries arrive by mail and stay in the backend. Choose the form in the options; the variant \"Text beside the form\" adds a text in a second column, e.g. the address or opening hours.": "Ein Formular aus dem Backend, z. B. für Kontakt oder Anmeldung. Einsendungen kommen per Mail und bleiben im Backend. Das Formular wählst Du in den Optionen; die Variante „Text neben dem Formular“ ergänzt einen Text in einer zweiten Spalte, z. B. Adresse oder Öffnungszeiten."
 "Form only": "Nur Formular"
+"The form across the width of the block.": "Das Formular über die Breite des Blocks."
+"The form with a text beside it, e.g. the address or opening hours. On narrow room the text follows the form.": "Das Formular mit einem Text daneben, z. B. Adresse oder Öffnungszeiten. Bei wenig Platz folgt der Text unter dem Formular."
 "Text beside the form": "Text neben dem Formular"
 "Beside the form, e.g. the address, opening hours or a contact person": "Neben dem Formular, z. B. Adresse, Öffnungszeiten oder Ansprechperson"
 # Website
