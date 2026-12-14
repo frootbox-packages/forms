@@ -18,14 +18,11 @@ use Frootbox\Core\Page\CreatePage;
 use Frootbox\Core\Page\PageHandler;
 use Frootbox\Core\Tests\Support\FixtureSite;
 use Frootbox\Core\Tests\Support\NotesTestCase;
-use Frootbox\Forms\Captcha\Proofs;
-use Frootbox\Forms\Entry\Entries;
 use Frootbox\Forms\Form\AddField;
 use Frootbox\Forms\Form\CreateForm;
 use Frootbox\Forms\Form\FieldType;
 use Frootbox\Forms\Form\PublishForm;
 use Frootbox\Forms\Website\FormToken;
-use Frootbox\Forms\Website\Sendings;
 use Frootbox\Forms\Website\SubmitForm;
 use Frootbox\Forms\Website\SubmitResult;
 use Nyholm\Psr7\ServerRequest;
@@ -37,10 +34,6 @@ abstract class FormsTestCase extends NotesTestCase
 {
     public const string ROOT = __DIR__ . '/..';
 
-    protected function tables(): array
-    {
-        return [Entries::TABLE, Sendings::TABLE, Proofs::TABLE];
-    }
 
     protected function environment(): Environment
     {

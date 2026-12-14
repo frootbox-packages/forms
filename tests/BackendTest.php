@@ -18,11 +18,9 @@ use Frootbox\Forms\Backend\ExportHandler;
 use Frootbox\Forms\Backend\FileHandler;
 use Frootbox\Forms\Backend\FormHandler;
 use Frootbox\Forms\Backend\FormsHandler;
-use Frootbox\Forms\Captcha\Proofs;
 use Frootbox\Forms\Entry\Entries;
 use Frootbox\Forms\FormsExtension;
 use Frootbox\Forms\Website\FormToken;
-use Frootbox\Forms\Website\Sendings;
 use Frootbox\Forms\Website\SubmitForm;
 use PHPUnit\Framework\Attributes\CoversClass;
 
@@ -34,11 +32,6 @@ use PHPUnit\Framework\Attributes\CoversClass;
 #[CoversClass(FileHandler::class)]
 final class BackendTest extends BackendTestCase
 {
-    protected function tables(): array
-    {
-        return [Entries::TABLE, Sendings::TABLE, Proofs::TABLE];
-    }
-
     protected function extensions(): Extensions
     {
         $forms = ExtensionPackage::fromManifest('frootbox/forms', (string) realpath(FormsTestCase::ROOT), psr4: ['Frootbox\Forms\\' => ['src/'], 'Frootbox\Forms\Migrations\\' => ['migrations/']]);
