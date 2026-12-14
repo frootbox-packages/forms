@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
 /* A form of the forms module. Values come from the tokens of the theme, with fallbacks. */
-.forms { display: flex; flex-direction: column; gap: var(--space-m, 1.5rem); max-inline-size: 40rem; }
+.forms { display: flex; flex-direction: column; gap: var(--space-m, 1.5rem); }
 .forms__title { margin: 0; font-size: var(--size-2xl, 2rem); }
 .forms__form { display: flex; flex-direction: column; gap: var(--space-s, 1rem); }
 .forms__note, .forms__hint { margin: 0; color: var(--color-muted, #57534e); font-size: var(--size-s, 0.875rem); }
