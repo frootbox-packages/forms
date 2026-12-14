@@ -7,8 +7,10 @@ options:
 {% if form %}
 {% set f = form %}
 <section class="forms forms--beside" id="form-{{ f.id }}"{% if f.language != content_language() %} lang="{{ f.language }}" dir="{{ f.direction }}"{% endif %}>
+  {#- The title stands above both columns. -#}
+  {% if f.title %}{{ heading_text(f.title, 0, {class: 'forms__title'}) }}{% endif %}
   <div class="forms__main">
-    {% include '@frootbox/forms/form.twig' %}
+    {% include '@frootbox/forms/form.twig' with { title: false } %}
   </div>
   {#- The text belongs to the block in the language of the page; the form may fall back to another. -#}
   <div class="forms__text"{% if f.language != content_language() %} lang="{{ content_language() }}"{% endif %}>{{ field('text') }}</div>

@@ -1,7 +1,7 @@
 {#- The form of the block Form, shared by its views (decision 0429). A theme
     overrides it in overrides/frootbox/forms/partials/form.twig. Expects f,
-    sent and failed from the view. -#}
-{% if f.title %}{{ heading_text(f.title, 0, {class: 'forms__title'}) }}{% endif %}
+    sent and failed from the view; with title: false the view shows the title itself. -#}
+{% if f.title and (title ?? true) %}{{ heading_text(f.title, 0, {class: 'forms__title'}) }}{% endif %}
 <div class="forms__success" role="status" tabindex="-1" data-forms-success{% if not sent %} hidden{% endif %}>
   {%- if sent %}<p>{{ f.success ?: t('Thank you, your message has been sent.') }}</p>{% endif -%}
 </div>
